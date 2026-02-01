@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+/server/node_modules
+/client/node_modules
+
+# Environment Variables (CRITICAL SECURITY)
+.env
+server/.env
+client/.env
+
+# Build Outputs
+dist
+build
+
+# OS Generated
+.DS_Store
+Thumbs.db
